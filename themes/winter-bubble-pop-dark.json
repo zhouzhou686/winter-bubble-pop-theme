@@ -9,7 +9,7 @@
     "primaryForeground": "#091620",
     "codeForeground": "#f79ac4",
     "sidebar": "#0a131b",
-    "card": "#13222fd9",
+    "card": "#12212eea",
     "homeGlow": "#5cc8f22b",
     "border": "#5ba4c73d",
     "cardBorder": "#6fbbe061",
@@ -60,8 +60,8 @@
     "chatColumn": {
       "src": "assets/chat-column-dark.svg",
       "rendering": "auto",
-      "opacity": 0.95,
-      "opacityDefault": 0.95,
+      "opacity": 0.96,
+      "opacityDefault": 0.96,
       "opacityStrong": 1
     }
   }
