@@ -1,0 +1,42 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "winter-bubble-pop-theme",
+  "displayName": "Winter Bubble Pop · 金冬天夏日泡泡枪",
+  "version": "1.0.0",
+  "description": "High-clarity paired Light & Dark Antigravity theme starring aespa Winter with a pink bubble gun — right-aligned portrait so chat text never blocks her face, paired with CSS-animated iridescent soap bubbles shooting from the nozzle. 以金冬天夏日泡泡枪写真打造的右置高清双模式动态泡泡主题。",
+  "author": {
+    "name": "zhouzhou686",
+    "url": "https://github.com/zhouzhou686"
+  },
+  "repository": "https://github.com/zhouzhou686/winter-bubble-pop-theme",
+  "logo": "assets/logo.svg",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "wallpaper",
+    "winter",
+    "aespa",
+    "bubbles",
+    "summer",
+    "light-mode",
+    "dark-mode"
+  ],
+  "i18n": {
+    "en": {
+      "displayName": "Winter Bubble Pop",
+      "description": "High-clarity paired Light & Dark Antigravity theme with right-aligned portrait and animated iridescent soap bubbles.",
+      "labels": {
+        "light": "Winter Bubble Pop",
+        "dark": "Winter Bubble Pop"
+      }
+    },
+    "zh-CN": {
+      "displayName": "金冬天 · 夏日泡泡枪",
+      "description": "高清晰度右置人像浅/深双模式原生主题，人物面部零遮挡，搭配泡泡枪口飘出的彩虹光泽动态肥皂泡。",
+      "labels": {
+        "light": "金冬天 · 夏日泡泡枪",
+        "dark": "金冬天 · 夏日泡泡枪"
+      }
+    }
+  }
+}

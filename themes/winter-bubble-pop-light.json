@@ -1,0 +1,68 @@
+{
+  "id": "winter-bubble-pop-light",
+  "label": "金冬天 · 夏日泡泡枪",
+  "mode": "light",
+  "seeds": {
+    "background": "#f3f9fc",
+    "foreground": "#172531",
+    "primary": "#1674a6",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#b82d6f",
+    "sidebar": "#e9f4fa",
+    "card": "#ffffffde",
+    "homeGlow": "#5cc8f233",
+    "border": "#6cb2d44d",
+    "cardBorder": "#5eaad17a",
+    "link": "#146e9e",
+    "success": "#217045",
+    "warning": "#945f08",
+    "error": "#c22b66",
+    "sidebarStrong": "#dff0f8",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#4e98bf80",
+    "cardBorderStrong": "#3e8ab3b8"
+  },
+  "syntax": {
+    "comment": "#526a7a",
+    "punctuation": "#415969",
+    "property": "#166899",
+    "deleted": "#c22b66",
+    "inserted": "#217045",
+    "tag": "#bf2a6c",
+    "constant": "#8e5214",
+    "number": "#945f08",
+    "string": "#236e42",
+    "attrName": "#196d9e",
+    "builtin": "#156e7d",
+    "operator": "#3e5e78",
+    "variable": "#172531",
+    "attrValue": "#216b4d",
+    "keyword": "#7a44a8",
+    "function": "#14659c",
+    "className": "#8c560e",
+    "regex": "#b53375"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "auto",
+      "opacity": 0.96,
+      "opacityDefault": 0.96,
+      "opacityStrong": 0.78
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "auto",
+      "opacity": 0.88,
+      "opacityDefault": 0.88,
+      "opacityStrong": 0.65
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "auto",
+      "opacity": 0.95,
+      "opacityDefault": 0.95,
+      "opacityStrong": 1
+    }
+  }
+}
